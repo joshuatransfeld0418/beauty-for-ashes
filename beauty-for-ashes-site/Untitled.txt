@@ -1,0 +1,12 @@
+beauty-for-ashes-site/
+│
+├── index.html   ← (this file)
+│
+└── images/
+    ├── logo.jpg
+    ├── hero-bg.png
+    ├── band-photo.jpg
+    ├── live-1.jpg
+    ├── live-2.jpg
+    └── live-3.jpg
+
